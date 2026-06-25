@@ -1,0 +1,6 @@
+{
+  "name": "Family Holiday Game Planner",
+  "description": "An interactive family holiday game builder, print utility, and game host companion, powered by Gemini and designed for memorable gatherings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
